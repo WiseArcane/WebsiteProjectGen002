@@ -1,0 +1,515 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stand Against Corruption</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Inter", sans-serif;
+            margin: 0;
+            background: #f3f6fa;
+            color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex-grow: 1;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a3d7c, #143061);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: white;
+            padding: 15px;
+            border-bottom: 1px solid #dcdcdc;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #1a3d7c;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #0f2347;
+        }
+
+        nav a.active {
+            color: #0f2347;
+            border-bottom: 3px solid #1a3d7c;
+            padding-bottom: 12px;
+        }
+        nav a:not(.active) {
+            padding-bottom: 15px;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+            display: none;
+        }
+
+        section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #1a3d7c;
+            font-weight: 700;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #1a3d7c;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .cta-button:hover {
+            background: #112a53;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a3d7c;
+            color: white;
+            margin-top: 60px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        header {
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        nav a {
+            animation: fadeIn 1.4s ease-in-out;
+        }
+
+        section {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        footer {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+            html {
+            scroll-behavior: smooth;
+        }
+
+        .slider-wrapper {
+            position: relative;
+            max-width: 400px;
+            margin: 30px auto 0;
+            overflow: hidden;
+        }
+
+        .creators-container {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(26, 61, 124, 0.8);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 24px;
+            cursor: pointer;
+            z-index: 10;
+        }
+        .slider-btn:hover {
+            background-color: #1a3d7c;
+        }
+        .creator-card {
+            width: 400px;
+            flex-shrink: 0;
+            text-align: center;
+        }
+        .creator-card img {
+            width: 250px;
+            height: 250px;
+            display: block;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #e0e6f0;
+            margin: 0 auto 15px;
+        }
+        .creator-card h3 {
+            font-weight: 600;
+            color: #1a3d7c;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Stand Against Corruption</h1>
+    <p>Promoting transparency. Empowering citizens. Defending integrity.</p>
+</header>
+
+<nav>
+    <a href="#issue">The Issue</a>
+    <a href="#facts">Facts</a>
+    <a href="#takeaction">Take Action</a>
+    <a href="#references">References</a>
+    <a href="#creators">Creators</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="issue">
+    <h2>What is Corruption?</h2>
+    
+    <p>
+        According to <strong>GAN Integrity’s Philippines Corruption Report (May 2021)</strong>, the Philippines suffers from widespread 
+        corruption affecting major sectors of governance. Corruption risks remain rampant across the <strong>judicial system, police 
+        service, public services, land administration, and natural resource management</strong>. Bribery, extortion, favoritism, red tape, 
+        and political interference continue to undermine public trust and government efficiency.
+    </p>
+
+    <p>
+        The <strong>2024 Transparency International Corruption Perceptions Index (CPI)</strong> reinforces this reality. The Philippines 
+        scored <strong>33 out of 100</strong> and ranked <strong>114th out of 180 countries</strong> in the 2023 index—performing significantly worse 
+        than both the <strong>regional average (44)</strong> and <strong>global average (43)</strong>. A lower score indicates a higher perception of 
+        corruption, highlighting the nation’s struggle with maintaining transparency, accountability, and good governance.
+    </p>
+
+    <p>
+        Corruption in the Philippines appears in many forms, including <strong>graft, bribery, cronyism, nepotism, impunity, 
+        embezzlement, extortion, racketeering, fraud, tax evasion, vote buying, lack of transparency, weak implementation of 
+        laws, and poor support for human rights</strong>. These issues are not isolated incidents but part of an entrenched pattern 
+        within political and administrative systems.
+    </p>
+
+    <h3>Political Dynasties and Nepotism</h3>
+    <p>
+        A major scholarly contribution to understanding systemic corruption is the study by <strong>Davis, Mendoza, and Yap (2024)</strong>. 
+        Their research directly links <strong>political dynasties and nepotism</strong> to elevated corruption risk. Using procurement-based 
+        corruption indicators, the <strong>Political Hirschman–Herfindahl Index (PHHI)</strong>, and the size of dominant political families 
+        in each province, they demonstrated that areas under dynastic control consistently show:
+    </p>
+
+    <ul>
+        <li>higher corruption-risk scores,</li>
+        <li>weaker institutional oversight,</li>
+        <li>more irregular procurement practices, and</li>
+        <li>reduced political accountability.</li>
+    </ul>
+
+    <p>
+        Concentrated political power allows officials to favor allies or relatives, bypass oversight mechanisms, and create 
+        opportunities for corrupt practices to thrive. This evidence strongly supports the argument that nepotism contributes 
+        to systemic misuse of public resources.
+    </p>
+
+    <h3>Historical and Institutional Roots</h3>
+    <p>
+        In <strong>Garrido’s (2025)</strong> historical analysis, corruption in the Philippines is described as a <strong>structural and deeply 
+        rooted phenomenon</strong>, tied to longstanding patronage networks, political clans, and weak institutions. Despite reforms 
+        across decades, corruption remains embedded due to inconsistent enforcement and resilience of elite political networks.
+    </p>
+
+    <p>
+        Similarly, <strong>Transparency International’s National Integrity System Study</strong> reveals that strong anti-corruption laws 
+        exist only on paper. In practice, <strong>weak enforcement, insufficient oversight, limited institutional capacity, and poor 
+        accountability</strong> allow corruption to persist across multiple government levels.
+    </p>
+
+    <h3>Recent Example</h3>
+    <p>
+        A recent controversy involving <strong>overpriced and ineffective flood control projects</strong> cost taxpayers hundreds of billions 
+        of pesos in wasted public funds. The scandal grew even louder when the President rebuked lawmakers involved with the 
+        statement <em>“Mahiya naman kayo!” (Shame on you!)</em>. This incident illustrates how corruption continues to affect infrastructure, 
+        budgeting, and public welfare.
+    </p>
+
+    <p>
+        In summary, corruption in the Philippines is not merely a series of isolated incidents. It is a systemic challenge shaped 
+        by dynastic politics, weak governance structures, historical patterns of patronage, and inadequate enforcement. Addressing 
+        it requires collective action, institutional strengthening, and sustained public awareness.
+    </p>
+</section>
+
+<section id="facts">
+    <h2>Key Facts</h2>
+    <ul>
+        <li>The Philippines scored <strong>33/100</strong> on the 2024 Corruption Perceptions Index, ranking <strong>114th out of 180 countries</strong>.</li>
+        <li>Corruption affects <strong>judicial system, police service, public services, land administration, and natural resources</strong>.</li>
+        <li>Common forms of corruption include <strong>graft, bribery, nepotism, embezzlement, extortion, vote-buying, and fraud</strong>.</li>
+        <li><strong>Political dynasties and nepotism</strong> increase corruption risk by concentrating power and weakening oversight.</li>
+        <li>Overpriced public projects, like <strong>ineffective flood control programs</strong>, have cost taxpayers <strong>hundreds of billions of pesos</strong>.</li>
+        <li>Weak enforcement of laws and institutional oversight allows corruption to persist despite anti-corruption measures.</li>
+    </ul>
+</section>
+
+<section id="takeaction">
+    <h2>How You Can Help</h2>
+    <p>Here are ways anyone can contribute:</p>
+    <ul>
+        <li><strong>Stay informed:</strong> Read credible reports and news on government transparency.</li>
+        <li><strong>Report misconduct:</strong> Use official channels (Ombudsman, Transparency bodies) to report corruption.</li>
+        <li><strong>Participate in governance:</strong> Attend local council meetings, public consultations, and community forums.</li>
+        <li><strong>Advocate for reform:</strong> Support policies that strengthen anti-corruption measures.</li>
+        <li><strong>Promote transparency:</strong> Share verified information online and hold public officials accountable.</li>
+        <li><strong>Vote wisely:</strong> Choose candidates with integrity, transparency, and track record of accountability.</li>
+    </ul>
+    <a id="join-movement-btn" class="cta-button" href="#">Join the Movement</a>
+</section>
+
+<section id="causes">
+    <h2>Causes of Corruption</h2>
+    <ul>
+        <li>Lack of transparency in government processes</li>
+        <li>Weak enforcement of laws and accountability systems</li>
+        <li>Political patronage and power imbalances</li>
+        <li>Poverty and economic pressure on communities</li>
+        <li>Cultural tolerance for bribery and shortcuts</li>
+    </ul>
+</section>
+
+<section id="effects">
+    <h2>Impact on Society</h2>
+    <ul>
+        <li>Reduced quality of public services</li>
+        <li>Loss of public trust in institutions</li>
+        <li>Slower economic development</li>
+        <li>Inequality and unfair opportunities</li>
+        <li>Higher crime and weakened justice system</li>
+    </ul>
+</section>
+
+<section id="laws">
+    <h2>Anti-Corruption Laws in the Philippines</h2>
+    <ul>
+        <li><strong>Republic Act 3019</strong> – Anti-Graft and Corrupt Practices Act</li>
+        <li><strong>Republic Act 6713</strong> – Code of Conduct and Ethical Standards for Public Officials</li>
+        <li><strong>Office of the Ombudsman</strong> – Investigates government misconduct</li>
+        <li><strong>Freedom of Information Order</strong> – Promotes transparency in government records</li>
+        <li><strong>Sandiganbayan</strong> – Special court for corruption cases</li>
+    </ul>
+</section>
+
+<section id="references">
+    <h2>References</h2>
+    <p>
+        <li>GAN Integrity. (2021, May). <i>Philippines Corruption Report.</i> GAN Integrity. 
+            <a href="https://ganintegrity.com" target="_blank" rel="noopener noreferrer">https://ganintegrity.com</a>
+        </li>
+        <li>Transparency International. (2023). <i>Corruption Perceptions Index 2023.</i> 
+            <a href="https://www.transparency.org/en/cpi/2023/index/nzl" target="_blank" rel="noopener noreferrer">https://www.transparency.org/en/cpi/2023/index/nzl</a>
+        </li>
+        <li>Davis, D. B., Mendoza, R. U., & Yap, J. K. (2024). <i>Corruption risk and political dynasties: Exploring the links using public procurement data in the Philippines.</i> Economics of Governance, 25(1), 81‑109. 
+            <a href="https://doi.org/10.1007/s10101-023-00306-4" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s10101-023-00306-4</a>
+        </li>
+        <li>Buendia, R. G. (2023). <i>Mitigating corruption in the Philippines through holistic governance?</i> Philippine Journal of Public Administration, 67. 
+            <a href="https://doi.org/10.5281/zenodo.10437210" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.10437210</a>
+        </li>
+        <li>Philippine News Agency. (2024, August 21). <i>New procurement law strengthens anti‑corruption in gov’t: DBM.</i> 
+            <a href="https://www.pna.gov.ph/articles/1231716" target="_blank" rel="noopener noreferrer">https://www.pna.gov.ph/articles/1231716</a>
+        </li>
+        <li>Garrido, R. (2025). <i>Historical roots of corruption in the Philippines: Political patronage and institutional weakness.</i> Journal of Southeast Asian Studies, 56(2), 215‑234.</li>
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: group3gen002@example.com</p>
+</section>
+
+<section id="creators">
+    <h2>Meet the Creators</h2>
+    <div class="slider-wrapper">
+        <button id="prev-btn" class="slider-btn" style="left: 0;">&#10094;</button>
+        <div class="creators-container">
+            <div class="creator-card">
+                <img src="chris1.jpg" alt="Creator 1">
+                <h3>Christine Domagas</h3>
+            </div>
+            <div class="creator-card">
+                <img src="cyril1.jpg" alt="Creator 2">
+                <h3>Cyril Mercado</h3>
+            </div>
+            <div class="creator-card">
+                <img src="ron1.png" alt="Creator 3">
+                <h3>Ron Ravancho</h3>
+            </div>
+            <div class="creator-card">
+                <img src="ren1.png" alt="Creator 4">
+                <h3>Rendil Robosa</h3>
+            </div>
+            <div class="creator-card">
+                <img src="clark1.png" alt="Creator 5">
+                <h3>Clark Villanueva</h3>
+            </div>
+            <div class="creator-card">
+                <img src="paolo1.png" alt="Creator 6">
+                <h3>Paulo Gonzales</h3>
+            </div>
+            <div class="creator-card">
+                <img src="jan1.png" alt="Creator 7">
+                <h3>Janry Malong</h3>
+            </div>
+            <div class="creator-card">
+                <img src="james1.jpg" alt="Creator 8">
+                <h3>James Caballero</h3>
+            </div>
+        </div>
+        <button id="next-btn" class="slider-btn" style="right: 0;">&#10095;</button>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    © GEN 002 Group 3 - Stand Against Corruption
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const navLinks = document.querySelectorAll('nav a');
+        const sections = document.querySelectorAll('section');
+
+        function showSection(hash) {
+            sections.forEach(section => {
+                section.style.display = 'none';
+            });
+
+            const targetSection = document.querySelector(hash);
+            if (targetSection) {
+                targetSection.style.display = 'block';
+                if (hash === '#creators') {
+                    calculateCardWidth();
+                }
+            }
+
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === hash) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        }
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                showSection(targetId);
+            });
+        });
+
+        if (navLinks.length > 0) {
+            showSection(navLinks[0].getAttribute('href'));
+        }
+
+        const joinButton = document.getElementById('join-movement-btn');
+        if (joinButton) {
+            joinButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Thank you for joining the movement! You will be notified of future updates.');
+            });
+        }
+
+        const creatorsContainer = document.querySelector('.creators-container');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const cards = document.querySelectorAll('.creator-card');
+
+        let cardWidth = 0;
+        let currentIndex = 0;
+        const totalCards = cards.length;
+
+        function calculateCardWidth() {
+            if (cards.length > 0) {
+                cardWidth = creatorsContainer.parentElement.offsetWidth;
+                updateSlider(false);
+            }
+        }
+
+        function updateSlider(withAnimation = true) {
+            creatorsContainer.style.transition = withAnimation ? 'transform 0.5s ease-in-out' : 'none';
+            creatorsContainer.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+            prevBtn.style.display = currentIndex === 0 ? 'none' : 'block';
+            nextBtn.style.display = currentIndex === totalCards - 1 ? 'none' : 'block';
+        }
+
+        nextBtn.addEventListener('click', () => {
+            if (currentIndex < totalCards - 1) {
+                currentIndex++;
+                updateSlider();
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateSlider();
+            }
+        });
+
+        window.addEventListener('resize', calculateCardWidth);
+    });
+</script>
+</body>
+</html>
